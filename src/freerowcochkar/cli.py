@@ -13,6 +13,8 @@ from .rules import extract_rules
 from .source_roles import mask_nonoperative_markdown
 
 
+import utils.transport
+import utils.session
 # Bounded CLI admission control. The library analyzer remains an explicitly
 # unbounded, caller-managed API; these are intentionally conservative ceilings.
 MAX_SOURCE_BYTES = 128 * 1024
